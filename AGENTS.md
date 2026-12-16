@@ -1,6 +1,6 @@
 # P3 Code
 
-P3 Code is an MIT fork of [T3 Code](https://github.com/pingdotgg/t3code). It is a coding-agent workspace with web, desktop and mobile source. The fork is maintained by Exowatt independently of T3 Tools Inc.
+P3 Code is an Apache-2.0 fork of [T3 Code](https://github.com/pingdotgg/t3code). It is a coding-agent workspace with web, desktop and mobile source. The fork is maintained by Exowatt independently of T3 Tools Inc.
 
 This repository is source-only: there is no P3 Code app-store listing or signed installer, and T3 Code distributions do not include P3 changes. Build from source using [the install guide](docs/user/install.md). Keep features usable without Exowatt services; Phi and Feads are optional. Do not use real private state, credentials or people as test fixtures.
 

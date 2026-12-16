@@ -3910,7 +3910,7 @@ const buildDesktopArtifactUnlocked = Effect.fn("buildDesktopArtifactUnlocked")(f
     private: true,
     packageManager: rootPackageJson.packageManager,
     description: "P3 Code desktop build",
-    license: "MIT",
+    license: "Apache-2.0",
     // Required by the .deb control file.
     homepage: "https://github.com/exowatt-oss/p3code",
     author: "Exowatt, Inc.",

@@ -2,7 +2,7 @@
 
 A desktop, web and mobile workspace for coding agents, with projects, durable threads, and optional integrations.
 
-![Status: maintained](https://img.shields.io/badge/status-maintained-brightgreen) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![Status: maintained](https://img.shields.io/badge/status-maintained-brightgreen) ![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)
 
 Created at [Exowatt](https://exowatt.com).
 
@@ -46,7 +46,7 @@ This fork is self-hosted and sends no usage data to Exowatt by default. Your sel
 
 ## License
 
-MIT, including Exowatt modifications. Keep the original [LICENSE](LICENSE) and see [NOTICE](NOTICE) for upstream and third-party attributions.
+P3 Code is licensed under the Apache License, Version 2.0; see [LICENSE](LICENSE). The upstream MIT license and notice for portions derived from T3 Code are preserved in [LICENSE-MIT](LICENSE-MIT). See [NOTICE](NOTICE) for upstream and third-party attributions.
 
 ## Contributing
 

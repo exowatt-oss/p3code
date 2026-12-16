@@ -1,9 +1,11 @@
 P3 Code
-Copyright (c) 2026 Exowatt, Inc. (modifications)
+Copyright 2026 Exowatt, Inc.
 
-Fork of T3 Code (https://github.com/pingdotgg/t3code).
-Copyright (c) 2026 T3 Tools Inc.
-The original MIT LICENSE and copyright notice are preserved in LICENSE. This fork is not endorsed by T3 Tools Inc.
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+P3 Code is derived from T3 Code (https://github.com/pingdotgg/t3code), Copyright (c) 2026 T3 Tools Inc., licensed under the MIT License. That copyright and permission notice is retained in LICENSE-MIT and continues to apply to the portions taken from T3 Code.
+
+This fork is not endorsed by T3 Tools Inc.
 
 Ghostty / libghostty (https://github.com/ghostty-org/ghostty): MIT, used by the upstream-inherited native and WebAssembly terminal assets. Its revision, build provenance and MIT notice are in apps/mobile/modules/t3-terminal/THIRD_PARTY_NOTICES.md and native/libghostty-vt/LICENSE.
 
